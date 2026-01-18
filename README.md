@@ -1,8 +1,6 @@
 # 🤖 AI Code Pair Programmer
 **with AutoGen Multi-Agent Framework**
 
-🌐 **See the Live Application**: [https://ai-code-pair-programmer.vercel.app/](https://ai-code-pair-programmer.vercel.app/)
-
 > **Ship faster with an AI pair programmer that plans, codes & critiques with you. Watch Planner, Coder, and Critic agents collaborate in a live graph to propose patches, explain them, and iterate with you.** ⚡
 
 ---
@@ -189,18 +187,9 @@
 
 ---
 
-## 📞 Support
-
-- 🐛 **Issues**: [GitHub Issues](https://github.com/derril-tech/ai-code-pair-programmer/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/derril-tech/ai-code-pair-programmer/discussions)
-
----
-
 <div align="center">
 
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
-
-[Live App](https://ai-code-pair-programmer.vercel.app/) • [Documentation](./ARCH.md) • [Contributing](./CONTRIBUTING.md)
 
 </div>
